@@ -1,11 +1,45 @@
 {
   "name": "request-fruge365",
-  "version": "1.0.0",
-  "description": "",
-  "main": "request.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "version": "1.0.3",
+  "description": "基于 axios 封装的请求工具，支持动态配置、自动 token 处理、错误拦截等功能",
+  "main": "lib/index.cjs.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./lib/index.cjs.js",
+      "types": "./index.d.ts"
+    }
   },
-  "author": "",
-  "license": "ISC"
+  "files": [
+    "index.js",
+    "lib/",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": ["axios", "request", "http", "api", "token", "interceptor"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepublishOnly": "echo \"Ready to publish\""
+  },
+  "author": "fruge365 <fruge365@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fruge365/request.git"
+  },
+  "homepage": "https://github.com/fruge365/request",
+  "bugs": {
+    "url": "https://github.com/fruge365/request/issues"
+  },
+  "dependencies": {
+    "axios": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "peerDependencies": {
+    "axios": ">=0.21.0"
+  }
 }
